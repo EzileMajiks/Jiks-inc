@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <body>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./contact.html">Contact Us</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="./products.html">Products</a></li>
+            </ul>
+        </nav>
+        <h2>Registration Form:</h2>
+        <form action="" method="post">
+            <table>
+                <!--Textboxes-->
+                <tr>
+                    <td width="100px">Name:</td>
+                    <td><input type="text" name="name" placeholder="enter your name" required></td>
+                </tr>
+                <tr>
+                    <td width="100px">Surname:</td>
+                    <td><input type="text" name="surname"></td>
+                </tr>
+                <!--Dropdown list-->
+                <tr>
+                    <td width="100">City:</td>
+                    <td>
+                        <select name="city">
+                            <option>--Select--</option>
+                            <option>Cape Town</option>
+                            <option>Durban</option>
+                            <option>Bloemfontein</option>
+                            <option>Polokwane</option>
+                            <option>Johannesburg</option>
+                            <option>Mbombela</option>
+                        </select>
+                    </td>
+                </tr>
+                <!--Radio Buttons-->
+                <tr>
+                    <td width="100">Gender:</td>
+                    <td><input type="radio" name="male">Male</td>
+                    <td><input type="radio" name="female">Female</td>
+                </tr>
+                <!--Checkboxes-->
+                <tr>
+                    <td width="100">Where did you hear about us?:</td>
+                    <td><input type="checkbox" name="television">Television</td>
+                    <td><input type="checkbox" name="newspaper">Newspaper</td>
+                    <td><input type="checkbox" name="interne">Internet</td>
+                </tr>
+                <!--Text area-->
+                <tr>
+                    <td width="100">Comments:</td>
+                    <td>
+                        <textarea rows="5" cols="25">
+
+                        </textarea>
+                    </td>
+                </tr>
+                <!--Attachments-->
+                <tr>
+                    <td width="100">Attachments:</td>
+                    <td><input type="file" name="attach"></td>
+                </tr>
+                <!--Buttons-->
+                <tr>
+                    <td width="100"></td>
+                    <td><input type="submit" name="submit" value="Submit"></td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
